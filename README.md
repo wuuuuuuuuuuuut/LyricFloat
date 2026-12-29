@@ -24,6 +24,8 @@
 
 要求：macOS 13+，装了 Command Line Tools（或 Xcode）。Swift 包没有第三方依赖。
 
+不想自己编译的话，可以从 [Releases](https://github.com/wuuuuuuuuuuuut/LyricFloat/releases/latest) 下载 `LyricFloat-1.4.0.zip`，解压后把 `LyricFloat.app` 拖到 `/Applications`。这是 ad-hoc 签名，不是 Developer ID 公证版；首次打开若被 Gatekeeper 拦下，到 **系统设置 › 隐私与安全性** 里点「仍要打开」，或右键 App → 打开。
+
 ```bash
 cd LyricFloat
 bash scripts/build-app.sh      # 跑测试 → release 构建 → 组装 .app → ad-hoc 签名
