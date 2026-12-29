@@ -51,4 +51,11 @@ open build/LyricFloat.app
 
 更多实现细节、验证数据和版本变化见 [DEVELOPMENT.md](DEVELOPMENT.md)。
 
+## 谁做的
+
+- **Luotongtime**（[@wuuuuuuuuuuuut](https://github.com/wuuuuuuuuuuuut)）：项目发起、产品方向、测试反馈
+- **DeepSeek Harness（deepseek-flash）**：代码实现、界面、调试与文档
+
+觉得有用的话，欢迎在仓库点个 ⭐，或分享给同样用 Mac 听歌的朋友。
+
 [其他截图](docs/) · [MIT 许可](LICENSE) © 2026 LyricFloat contributors
